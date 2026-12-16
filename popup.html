@@ -1,0 +1,53 @@
+<!--
+LEHA Fetch Studio - Universal Download Manager Extension
+Copyright (c) 2026 LEHA. All rights reserved.
+Licensed under the Apache License 2.0.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LEHA Fetch Studio</title>
+    <link rel="icon" href="icons/icon_32.png" />
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body class="popup">
+    <header>
+      <img width="152" src="icons/logo_full.png" alt="LEHA Fetch" /><button
+        id="manager"
+        data-text="managerShort"
+      ></button
+      ><a href="options.html" target="_blank" data-text="options"></a>
+    </header>
+    <div role="status" id="notice"></div>
+    <section id="queue" hidden>
+      <nav id="actions"></nav>
+      <section id="queueItems"></section>
+    </section>
+    <section id="discovery">
+      <nav id="filters"></nav>
+      <div class="row tools">
+        <input type="search" id="search" /><button id="rescan" data-text="rescan"></button>
+      </div>
+      <div id="bulk">
+        <label><input type="checkbox" id="allItems" /><span data-text="selectAll"></span></label
+        ><button id="selected"></button><button class="primary" id="downloadAll"></button>
+      </div>
+      <section id="items"></section>
+      <footer>
+        <details>
+          <summary data-text="directLink"></summary>
+          <form id="direct" class="row">
+            <input required type="url" pattern="https?://.+" id="url" /><button
+              class="primary"
+              data-text="download"
+            ></button>
+          </form>
+        </details>
+        <button id="more" data-text="more"></button>
+      </footer>
+    </section>
+  </body>
+</html>

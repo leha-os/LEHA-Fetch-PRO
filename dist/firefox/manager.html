@@ -1,0 +1,31 @@
+<!--
+LEHA Fetch Studio - Universal Download Manager Extension
+Copyright (c) 2026 LEHA. All rights reserved.
+Licensed under the Apache License 2.0.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LEHA Fetch Studio</title>
+    <link rel="icon" href="icons/icon_32.png" />
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="manager.js"></script>
+  </head>
+  <body class="manager">
+    <header>
+      <img width="152" src="icons/logo_full.png" alt="LEHA Fetch" /><a
+        href="options.html"
+        target="_blank"
+        data-text="options"
+      ></a>
+    </header>
+    <div role="status" id="notice"></div>
+    <h1 data-text="manager"></h1>
+    <section id="queue">
+      <nav id="actions"></nav>
+      <section id="queueItems"></section>
+    </section>
+  </body>
+</html>

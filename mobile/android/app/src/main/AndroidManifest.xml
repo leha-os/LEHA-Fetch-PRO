@@ -1,0 +1,21 @@
+<!--
+LEHA Fetch Studio - Universal Download Manager Extension
+Copyright (c) 2026 LEHA. All rights reserved.
+Licensed under the MIT License.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="LEHA Fetch Studio" android:icon="@drawable/icon" android:requestLegacyExternalStorage="false" android:allowBackup="false">
+ <activity android:name=".ShareActivity" android:exported="true">
+ <intent-filter>
+ <action android:name="android.intent.action.SEND"/>
+ <category android:name="android.intent.category.DEFAULT"/>
+ <data android:mimeType="text/*"/>
+ </intent-filter>
+ <intent-filter>
+ <action android:name="android.intent.action.MAIN"/>
+ <category android:name="android.intent.category.LAUNCHER"/>
+ </intent-filter>
+ </activity>
+ </application>
+</manifest>

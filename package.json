@@ -1,0 +1,17 @@
+{
+  "name": "leha-fetch-studio",
+  "productName": "LEHA_Fetch_Studio",
+  "author": "LEHA",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Cross-platform IDM-like download manager with high-speed parallel transfers and persistent resume.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "firefox": "node scripts/firefox.js"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.9"
+  }
+}

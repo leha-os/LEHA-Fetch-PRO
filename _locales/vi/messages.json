@@ -1,0 +1,11 @@
+{
+  "description": {
+    "message": "Phát hiện và lưu nội dung ngay trên thiết bị."
+  },
+  "menu": {
+    "message": "Tải bằng LEHA Fetch Studio"
+  },
+  "download": {
+    "message": "Tải xuống"
+  }
+}

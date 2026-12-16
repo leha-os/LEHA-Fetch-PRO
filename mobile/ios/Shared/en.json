@@ -1,0 +1,12 @@
+{
+  "address": "HTTPS file or page URL",
+  "download": "Download direct file",
+  "open": "Open page in browser",
+  "error": "Check the HTTPS address and try again.",
+  "hint": "Share a direct HTTPS file link to LEHA Fetch Studio, then select a folder in Files.",
+  "share": "Share a direct HTTPS link.",
+  "save": "Download to Files",
+  "close": "Close",
+  "running": "Downloading…",
+  "failed": "Could not download. Use a direct file link."
+}

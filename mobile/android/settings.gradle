@@ -1,0 +1,8 @@
+/*
+ * LEHA Fetch Studio - Universal Download Manager Extension
+ * Copyright (c) 2026 LEHA. All rights reserved.
+ * Licensed under the MIT License.
+ */
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+rootProject.name = "LEHA_Fetch_Studio"
+include ':app'

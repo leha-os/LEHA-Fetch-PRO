@@ -1,0 +1,17 @@
+/*
+ * LEHA Fetch Studio - Universal Download Manager Extension
+ * Copyright (c) 2026 LEHA. All rights reserved.
+ * Licensed under the MIT License.
+ */
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'studio.leha.fetch'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'studio.leha.fetch'
+        minSdk 29
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+}

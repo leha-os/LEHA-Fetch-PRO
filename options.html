@@ -1,0 +1,43 @@
+<!--
+LEHA Fetch Studio - Universal Download Manager Extension
+Copyright (c) 2026 LEHA. All rights reserved.
+Licensed under the Apache License 2.0.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LEHA Fetch Studio</title>
+    <link rel="icon" href="icons/icon_32.png" />
+    <link rel="stylesheet" href="popup.css" />
+    <script type="module" src="options.js"></script>
+  </head>
+  <body class="options">
+    <header><img width="152" src="icons/logo_full.png" alt="LEHA Fetch" /></header>
+    <div role="status" id="notice"></div>
+    <h1 data-text="options"></h1>
+    <form id="settings">
+      <label
+        ><span data-text="language"></span
+        ><select id="language">
+          <option value="en">English</option>
+          <option value="vi">VI</option>
+        </select></label
+      ><label
+        ><span data-text="threads"></span
+        ><select id="threads">
+          <option>8</option>
+          <option>16</option>
+          <option>32</option>
+        </select></label
+      ><label
+        ><span data-text="rate"></span
+        ><input type="number" min="0" step="0.01" required id="rate" /></label
+      ><label><span data-text="floating"></span><input type="checkbox" id="floating" /></label
+      ><label><span data-text="refresh"></span><input type="checkbox" id="refresh" /></label
+      ><label><span data-text="credits"></span><input type="checkbox" id="credits" /></label
+      ><button class="primary" data-text="save"></button>
+    </form>
+  </body>
+</html>

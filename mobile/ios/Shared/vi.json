@@ -1,0 +1,12 @@
+{
+  "address": "Liên kết HTTPS đến tệp hoặc trang",
+  "download": "Tải tệp trực tiếp",
+  "open": "Mở trang trong trình duyệt",
+  "error": "Kiểm tra liên kết HTTPS và thử lại.",
+  "hint": "Chia sẻ liên kết HTTPS trực tiếp đến LEHA Fetch Studio rồi chọn thư mục trong Tệp.",
+  "share": "Chia sẻ liên kết HTTPS trực tiếp.",
+  "save": "Tải xuống Tệp",
+  "close": "Đóng",
+  "running": "Đang tải…",
+  "failed": "Không thể tải. Hãy dùng liên kết trực tiếp đến tệp."
+}

@@ -1,0 +1,43 @@
+# LEHA Fetch Studio - Universal Download Manager Extension
+# Copyright (c) 2026 LEHA. All rights reserved.
+# Licensed under the Apache License 2.0.
+name: LEHA_Fetch_Studio
+options:
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  MARKETING_VERSION: 1.0.0
+  CURRENT_PROJECT_VERSION: 1
+  SWIFT_VERSION: "5.0"
+  GENERATE_INFOPLIST_FILE: YES
+  INFOPLIST_KEY_CFBundleDisplayName: LEHA Fetch Studio
+targets:
+  Fetch:
+    type: application
+    platform: iOS
+    sources: [App, Shared]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: studio.leha.fetch
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    dependencies:
+      - target: Share
+        embed: true
+  Share:
+    type: app-extension
+    platform: iOS
+    sources: [Share, Shared]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: studio.leha.fetch.share
+      APPLICATION_EXTENSION_API_ONLY: YES
+    info:
+      path: Share/Info.plist
+      properties:
+        CFBundleDisplayName: LEHA Fetch Studio
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsWebURLWithMaxCount: 1
+              NSExtensionActivationSupportsText: true

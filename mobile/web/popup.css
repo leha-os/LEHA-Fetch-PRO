@@ -1,0 +1,156 @@
+/*
+ * LEHA Fetch Studio - Universal Download Manager Extension
+ * Copyright (c) 2026 LEHA. All rights reserved.
+ * Licensed under the Apache License 2.0.
+ */
+
+:root {
+  color-scheme: light dark;
+  --bg: #f4f7f9;
+  --card: #fff;
+  --ink: #10243a;
+  --muted: #516579;
+  --soft: #e6edf1;
+  --accent: #006c55;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c1621;
+    --card: #142334;
+    --ink: #f3f8fd;
+    --muted: #abc0ce;
+    --soft: #23384c;
+    --accent: #00785d;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0 auto;
+  padding: 16px;
+  max-width: 800px;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    14px/1.5 system-ui,
+    sans-serif;
+}
+.popup {
+  width: 460px;
+  max-width: 100vw;
+  min-height: 300px;
+}
+header,
+nav,
+.row,
+label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+header {
+  margin-bottom: 20px;
+}
+header img {
+  margin-right: auto;
+  background: white;
+  border-radius: 8px;
+  padding: 4px 9px;
+}
+a,
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+  background: var(--soft);
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  min-width: 0;
+}
+a,
+button {
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+button:hover,
+a:hover {
+  filter: brightness(0.93);
+}
+.primary,
+.selected {
+  background: var(--accent);
+  color: white;
+}
+nav {
+  gap: 5px;
+  margin: 15px 0;
+}
+article,
+#settings {
+  padding: 15px;
+  background: var(--card);
+  border-radius: 12px;
+  margin: 10px 0;
+  box-shadow: 0 2px 6px #12223809;
+}
+strong,
+#url {
+  flex: 1;
+  min-width: 100px;
+  overflow-wrap: anywhere;
+}
+strong {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+small,
+p {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+small {
+  display: block;
+  margin-top: 6px;
+}
+label {
+  justify-content: space-between;
+  padding: 12px 0;
+}
+#rate {
+  max-width: 100px;
+}
+#search,
+progress {
+  width: 100%;
+}
+progress {
+  height: 9px;
+  accent-color: #079777;
+  margin-top: 14px;
+}
+.error {
+  color: light-dark(#ad3122, #ffb3ad);
+}
+@media (max-width: 420px) {
+  body {
+    padding: 10px;
+  }
+  header img {
+    width: 120px;
+  }
+  button,
+  a {
+    padding: 7px;
+  }
+  article {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "description": {
+    "message": "Discover and save media and files locally."
+  },
+  "menu": {
+    "message": "Download with LEHA Fetch Studio"
+  },
+  "download": {
+    "message": "Download"
+  }
+}
