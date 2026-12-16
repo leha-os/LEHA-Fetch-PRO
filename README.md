@@ -1,4 +1,4 @@
-<p align="center"><img src="icons/logo_full.png" alt="LEHA Fetch" width="360"></p>
+<p align="center"><img src="icons/logo_full_light.png" alt="LEHA Fetch" width="360"></p>
 
 # LEHA Fetch Studio
 
