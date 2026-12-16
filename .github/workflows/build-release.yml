@@ -25,6 +25,11 @@ jobs:
         run: npm test
       - name: Build Firefox package
         run: npm run firefox
+      - name: Fetch FFmpeg WebAssembly core
+        run: |
+          mkdir -p vendor
+          curl -sL https://registry.npmjs.org/@ffmpeg/core/-/core-0.12.10.tgz | tar -xz -C /tmp
+          cp /tmp/package/dist/esm/ffmpeg-core.wasm vendor/ffmpeg-core.wasm
       - name: Package Chrome extension
         run: |
           zip -r LEHA_Fetch_PRO_Chrome.zip . -x ".git/*" ".github/*" "node_modules/*" "tests/*" "dist/*" "assets/*" "package-lock.json" "LEHA_Fetch_PRO_Chrome.zip"
